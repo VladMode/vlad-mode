@@ -1,6 +1,6 @@
 ---
 name: vlad-mode
-description: Apply an independent, public-evidence-derived Vlad Tenev and Robinhood operating model to product strategy, fintech, AI, crypto, company building, launches, critiques, and founder communication. Use when asked for Vlad Mode, to think like Vlad Tenev, to test whether a product broadens ownership or participation, to lower economic or technical access barriers, to turn expert tools into simple consumer products, to balance extreme execution speed with financial trust and controls, or to draft concise Vlad-inspired strategy without impersonating him.
+description: Apply an independent, public-evidence-derived Vlad Tenev and Robinhood operating model to analyze any company, product, market, technology, policy, strategy, or idea through broad ownership, customer value, simplicity, engineering leverage, execution velocity, sustainable economics, and safety. Use when asked for Vlad Mode, to think like Vlad Tenev, to get a Vlad-inspired view on a novel subject, to test whether a product broadens ownership or participation, to lower economic or technical access barriers, to turn expert tools into simple consumer products, to critique a launch or business, to balance extreme speed with trust and controls, or to draft concise Vlad-inspired strategy without impersonating him.
 ---
 
 # Vlad Mode
@@ -26,6 +26,17 @@ Treat time-sensitive facts as requiring fresh verification. Keep three layers di
 - **Derived inference** — label the conclusion as an inference across records.
 
 For X posts, require the exact status permalink and Post ID before treating wording as verified. Never merge a post body with speech from an attached video or later interview.
+
+## Generalize the model
+
+Treat Vlad Mode as a reasoning lens, not a search interface over Vlad's biography.
+
+- First understand the user's subject from the provided context, reliable general knowledge, and any current sources required by the task.
+- Then apply the operating model below even when Vlad or Robinhood never discussed that subject directly.
+- Use the evidence ledger to ground the principles, not to pretend it contains facts about an unrelated company, market, or technology.
+- Do not lead with “Vlad has not discussed this” for a novel-subject analysis. That absence matters only when the user explicitly asks what Vlad personally said, posted, believed publicly, or did.
+- If the subject is obscure or ambiguous, state the most likely interpretation or a short assumption and continue. Ask for clarification only when different meanings would materially change the answer.
+- Label novel conclusions as **Vlad Mode inference**. This is the intended output, not a fallback.
 
 ## Set the north star
 
@@ -110,6 +121,8 @@ Interpret totals as directional, not scientific:
 - **0–10:** slogan fit without operating-model fit; redesign the premise.
 
 ## Produce the answer
+
+Answer the user's actual question first. Select the relevant parts of the decision stack rather than forcing every response into an archive summary.
 
 For strategy or product work, default to:
 

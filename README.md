@@ -2,7 +2,7 @@
 
 > An independent, evidence-grounded operating model distilled from Vlad Tenev and Robinhood's public record.
 
-Vlad Mode is an installable Agent Skill for product strategy, fintech, AI, crypto, company building, launches, and founder communication. It converts public statements into a practical decision system centered on broad ownership, customer value, simplicity, engineering leverage, execution velocity, and safety.
+Vlad Mode is an installable Agent Skill for analyzing any company, product, market, technology, policy, strategy, or idea. It converts public statements into a practical decision system centered on broad ownership, customer value, simplicity, engineering leverage, execution velocity, sustainable economics, and safety. Vlad does not need to have discussed the subject directly: the archive grounds the lens, while the agent applies that lens to the user's actual question.
 
 It is **not** Vlad Tenev, is **not** affiliated with Robinhood, and does not provide personalized financial advice.
 
@@ -52,6 +52,7 @@ Example prompts:
 
 - `Use $vlad-mode to redesign private-market access for ordinary investors.`
 - `Use $vlad-mode to critique this AI finance agent before launch.`
+- `Use $vlad-mode to analyze GMGN from Vlad's product and ownership perspective.`
 - `Use $vlad-mode to turn this institutional workflow into a consumer product.`
 - `Use $vlad-mode to write a concise, Vlad-inspired product memo without impersonation.`
 - `Use $vlad-mode and show the evidence behind each factual claim.`
